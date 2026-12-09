@@ -1,0 +1,10 @@
+# 统一换行：仓库里存 LF，检出到 Windows 时 .bat / .ps1 用 CRLF
+# （.bat 如果变成 LF，goto :label 可能会失效）
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.c text eol=crlf
+*.cpp text eol=crlf
+*.h text eol=crlf
+*.md text eol=lf
